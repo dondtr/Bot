@@ -3483,6 +3483,10 @@
           "type": "other"
         },
         {
+          "target": "play-stb.ownit.se",
+          "type": "other"
+        },
+        {
           "target": "vdp.telenor.se",
           "type": "other"
         },
@@ -3607,7 +3611,7 @@
     "disabled": false,
     "managed": null,
     "min_bounty": 50,
-    "max_bounty": 3500,
+    "max_bounty": 2000,
     "targets": {
       "in_scope": [
         {
