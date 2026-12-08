@@ -10676,10 +10676,10 @@
         },
         {
           "type": "website",
-          "target": "http://arcanitegames.ca/",
-          "uri": "http://arcanitegames.ca/",
-          "name": "http://arcanitegames.ca/",
-          "ipAddress": ""
+          "target": "http://hytale.dev",
+          "uri": "http://hytale.dev",
+          "name": "http://hytale.dev",
+          "ipAddress": null
         }
       ],
       "out_of_scope": []
