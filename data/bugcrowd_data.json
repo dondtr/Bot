@@ -12513,27 +12513,6 @@
           "uri": "https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview",
           "name": "K-SSO SAML SSO OAuth Kerberos User Management for Jira - Data Center - https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview",
           "ipAddress": null
-        },
-        {
-          "type": "website",
-          "target": "https://marketplace.atlassian.com/apps/1233591/kantega-user-management-license-optimizer-for-confluence?hosting=cloud&tab=overview",
-          "uri": "https://marketplace.atlassian.com/apps/1233591/kantega-user-management-license-optimizer-for-confluence?hosting=cloud&tab=overview",
-          "name": "Kantega User Management & License Optimizer for Confluence - Cloud - https://marketplace.atlassian.com/apps/1233591/kantega-user-management-license-optimizer-for-confluence?hosting=cloud&tab=overview",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
-          "target": "https://marketplace.atlassian.com/apps/1230481/kantega-user-management-license-optimizer-for-jira?hosting=cloud&tab=overview",
-          "uri": "https://marketplace.atlassian.com/apps/1230481/kantega-user-management-license-optimizer-for-jira?hosting=cloud&tab=overview",
-          "name": "Kantega User Management & License Optimizer for Jira - Cloud - https://marketplace.atlassian.com/apps/1230481/kantega-user-management-license-optimizer-for-jira?hosting=cloud&tab=overview",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
-          "target": "https://marketplace.atlassian.com/apps/1228920/issue-work-item-summary-description-templates-for-jira?hosting=cloud&tab=overview",
-          "uri": "https://marketplace.atlassian.com/apps/1228920/issue-work-item-summary-description-templates-for-jira?hosting=cloud&tab=overview",
-          "name": "Issue/Work Item Summary & Description Templates for Jira - Cloud - https://marketplace.atlassian.com/apps/1228920/issue-work-item-summary-description-templates-for-jira?hosting=cloud&tab=overview",
-          "ipAddress": null
         }
       ],
       "out_of_scope": []
@@ -15235,6 +15214,13 @@
           "uri": "https://play.google.com/store/search?q=mall+of+emirates&c=apps&hl=en_IN",
           "name": "Mall of the Emirates (Android)",
           "ipAddress": null
+        },
+        {
+          "type": "android",
+          "target": "https://play.google.com/store/apps/details?id=com.belongi.moe",
+          "uri": "https://play.google.com/store/apps/details?id=com.belongi.moe",
+          "name": "https://play.google.com/store/apps/details?id=com.belongi.moe",
+          "ipAddress": null
         }
       ],
       "out_of_scope": []
@@ -15249,13 +15235,6 @@
     "max_payout": 2500,
     "targets": {
       "in_scope": [
-        {
-          "type": "android",
-          "target": "https://play.google.com/store/apps/details?id=com.belongi.moe",
-          "uri": "https://play.google.com/store/apps/details?id=com.belongi.moe",
-          "name": "https://play.google.com/store/apps/details?id=com.belongi.moe",
-          "ipAddress": null
-        },
         {
           "type": "api",
           "target": "https://api.mafshoppingmalls.com/",
