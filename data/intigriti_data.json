@@ -2944,72 +2944,6 @@
     }
   },
   {
-    "id": "afeb2624-ac2e-46bc-b078-b0e018baeb62",
-    "name": "Cloudways by DigitalOcean",
-    "company_handle": "digitalocean",
-    "handle": "cloudways",
-    "url": "https://www.intigriti.com/programs/digitalocean/cloudways/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "USD"
-    },
-    "max_bounty": {
-      "value": 4000,
-      "currency": "USD"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.cloudways.com",
-          "description": "All external services/software like `support.cloudways.com` and `feedback.cloudways.com` that are not owned, managed or controlled by Cloudways are considered out of scope and ineligible for rewards.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "api.cloudways.com",
-          "description": "Cloudways API offers an alternative to the Cloudways Platform. Many, but not all actions that Cloudways Platform allows through the UI can also be performed through Cloudways API.\n\nIn the event a vulnerability is applicable to both the Cloudways Platform (platform.cloudways.com) and API, it will be treated as one root incident.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "developers.cloudways.com",
-          "description": "Cloudways Developers authorizes the API key to use Cloudways API. The vulnerability testing of this target should focus on the process of API authorization ONLY. All other areas on Cloudways developers are strictly OUT OF SCOPE.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "platform.cloudways.com",
-          "description": "Cloudways Platform is the primary target for this program. Cloudways Platform is the main interaction point for Cloudways customers. Through the Platform, customers could launch managed cloud servers and then set up their application on these servers. Once the application is up, Cloudways Platform provides users with options to manage their servers and applications.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "unified.cloudways.com",
-          "description": "Cloudways Platofrm with new UI along with new api and backend to handle all the services of Cloudways",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.cloudways.com",
-          "description": "Cloudways website is the corporate website that is often the initial touchpoint for a significant number of interactions between visitors, customers and Cloudways. It offers product details and related corporate information to visitors.\n",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "css-tricks.com",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
     "id": "6f38540e-cba1-4897-a20e-0349a6734604",
     "name": "Coke One North America",
     "company_handle": "tccc",
@@ -3426,6 +3360,199 @@
     }
   },
   {
+    "id": "bd22f48d-633e-4b26-bf71-e4778d41b247",
+    "name": "DataCamp",
+    "company_handle": "datacamp",
+    "handle": "datacamp",
+    "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 25,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 1500,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "profiles-api.datacamp.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "app.datacamp.com/certification",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "app.datacamp.com/groups",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "app.datacamp.com/learn",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "assessment-api.datacamp.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "assessment-v2.datacamp.com ",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "assessment.datacamp.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "campus.datacamp.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "android",
+          "endpoint": "com.datacamp",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "ios",
+          "endpoint": "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "practice.datacamp.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "projects.datacamp.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.datacamp.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.datacamp.com/datalab",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.datacamp.com",
+          "description": null,
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.it.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "app.datacamp.com/recruit",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "ast-viewer.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "confluence.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "dccertified.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "intranet.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "jira.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "links.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "rdocumentation.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "signature.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "status.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "support.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "talent-jobs-api.datacamp.com",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
     "id": "8bf1f259-cac9-4114-9b84-3b950897b1ec",
     "name": "De Morgen",
     "company_handle": "dpgm",
@@ -3713,391 +3840,6 @@
         }
       ],
       "out_of_scope": []
-    }
-  },
-  {
-    "id": "dd9dba85-e047-42f3-b59e-9328c7d49672",
-    "name": "DigitalOcean",
-    "company_handle": "digitalocean",
-    "handle": "digitalocean",
-    "url": "https://www.intigriti.com/programs/digitalocean/digitalocean/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "USD"
-    },
-    "max_bounty": {
-      "value": 10000,
-      "currency": "USD"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.digitalocean.com",
-          "description": "Please review the __*.digitalocean.com Out of Scope Subdomains__ section below to ensure testing of only in-scope domain assets.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "iprange",
-          "endpoint": "169.254.169.254",
-          "description": "Metadata service available at http://169.254.169.254/ from Droplets",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "api.digitalocean.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "cloud.digitalocean.com",
-          "description": "Findings against resources owned by your account should be filed underneath this asset.\n\n* While performing your research, please limit the scope of testing to only the accounts or resources that are owned by you.\n* If you discover a vulnerability that could allow you to bypass existing controls and gain access to other accounts, **please do not take any further action** against those accounts or data that are not owned by you.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "amd.digitalocean.com",
-          "description": "This asset follows the same testing guidelines as `cloud.digitalocean.com`.\n\n* While performing your research, please limit the scope of testing to only the accounts or resources that are owned by you.\n* If you discover a vulnerability that could allow you to bypass existing controls and gain access to other accounts, **please do not take any further action** against those accounts or data that are not owned by you.\n\nNote that we consider `cloud.digitalocean.com` and `amd.digitalocean.com` as having functionally the same backend codebase.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "inference.do-ai.run",
-          "description": "DigitalOcean Serverless Inference API",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "marketplace.digitalocean.com",
-          "description": "Note that marketplace 1-click apps and add-ons are maintained by our partnered vendors and are out of scope. \nPlease see the \"Out of Scope\" section below for more info.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.digitalocean.com",
-          "description": "Includes DigitalOcean Community, www.digitalocean.com/community",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "digitaloceanmirrors.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "digitaloceanpartners.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "digitaloceanstatus.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "digitaloceantest.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "do.co",
-          "description": "Company shortlink service",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "hackathon-tracker.digitalocean.com",
-          "description": "API for hacktoberfest.com",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "hacktoberfest.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "paperspace.com",
-          "description": "We do not currently offer bounty rewards for findings related to the `paperspace.com` domain or associated sub-domains.",
-          "impact": "No Bounty"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/do-agent",
-          "description": "A daemon that helps collect system metrics from droplets",
-          "impact": "No Bounty"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/droplet-agent",
-          "description": "A daemon that enables web console access on droplets",
-          "impact": "No Bounty"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/doctl",
-          "description": "The official command line interface for the DigitalOcean API",
-          "impact": "No Bounty"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/terraform-provider-digitalocean",
-          "description": "DigitalOcean's official Terraform provider",
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.snapshooter.com",
-          "description": "SnapShooter is a cloud backup and recovery solution.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/action-doctl",
-          "description": "GitHub Actions for DigitalOcean - doctl",
-          "impact": "Out of scope"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/godo",
-          "description": "DigitalOcean's Go API client",
-          "impact": "Out of scope"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/pydo",
-          "description": "DigitalOcean's Python API client",
-          "impact": "Out of scope"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/go-nbd",
-          "description": "Golang-only network block device client",
-          "impact": "Out of scope"
-        },
-        {
-          "type": null,
-          "endpoint": "https://github.com/digitalocean/do-markdownit",
-          "description": "Markdown plugin run against all user-submitted content on https://digitalocean.com/community",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "anchor.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "brand.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "cloudsupport.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "deploy.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "email.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "events.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "go.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "groove.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "helpdesk.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "ideas.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "investor.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "investors.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "ir.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "mirrors.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "pilot.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "rewards.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "segment.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "status.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "tracking.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "waves.digitalocean.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.db.ondigitalocean.com",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope.\n\nAny database created inside your own account on this domain are considered in-scope. Use the `cloud.digitalocean.com` asset in that case.\n\nFindings in Standard Edition PostgreSQL, Standard Edition MySQL, Valkey, Kafka, and OpenSearch should be submitted to [our partner, Aiven](https://bugcrowd.com/engagements/aiven-mbb-og).",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.db1.ondigitalocean.com",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope.\n\nAny database created inside your own account on this domain are considered in-scope. Use the `cloud.digitalocean.com` asset in that case.\n\nFindings in Standard Edition PostgreSQL, Standard Edition MySQL, Valkey, Kafka, and OpenSearch should be submitted to [our partner, Aiven](https://bugcrowd.com/engagements/aiven-mbb-og).",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.digitaloceanspaces.com",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope.\n\nAny Spaces buckets created inside your own account on this domain are considered in-scope. Use the `cloud.digitalocean.com` asset in that case.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.doserverless.co",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope.\n\nAny Functions created inside your own account on this domain are considered in-scope. Use the `cloud.digitalocean.com` asset in that case.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.k8s.ondigitalocean.com",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope.\n\nAny Kubernetes clusters created inside your own account on this domain are considered in-scope. Use the `cloud.digitalocean.com` asset in that case.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.ondigitalocean.app",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope.\n\nAny Apps created inside your own account on this domain are considered in-scope. Use the `cloud.digitalocean.com` asset in that case.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "registry.digitalocean.com/*",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope.\n\nAny container registries created inside your own account on this domain are considered in-scope. Use the `cloud.digitalocean.com` asset in that case.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.agents-internal.do-ai.run",
-          "description": "Customers' resources are hosted underneath this domain, so the entire domain should be considered out-of-scope. \n\nCustomer-deployed agents at `adk-agent-{id}.agents-internal.do-ai.run` are OOS. Any AI agents created inside your own account on this domain are considered in-scope (with the exclusion of agent model vulnerabilities). Use the `cloud.digitalocean.com` asset in that case.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Assets created by other DigitalOcean customers",
-          "description": "**Any asset (Droplet, Space, or otherwise) created by other DigitalOcean customers are not to be tested under any circumstances.**",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.doserverless-dev3.io",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.ondbaasdev.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.onstagingocean.app",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Marketplace Apps and Add-Ons",
-          "description": "The marketplace applications and add-ons are maintained by our partnered vendors. \nSecurity issues against these components of the marketplace are not in the scope of this program and ineligible for bounty rewards, but we are happy to help facilitate communications to the application owners.\nPlease reach out to us at security@digitalocean.com for facilitation.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Other DigitalOcean open source projects not listed",
-          "description": "All open source projects hosted by DigitalOcean not otherwise listed as in-scope are out-of-scope.",
-          "impact": "Out of scope"
-        }
-      ]
     }
   },
   {
@@ -5325,54 +5067,6 @@
     }
   },
   {
-    "id": "0bcc2455-bd63-490b-b725-890a93a1c678",
-    "name": "Fing Bug Bounty Program",
-    "company_handle": "lansweeper",
-    "handle": "fing",
-    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 3500,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "service.fing.com",
-          "description": "Our public cloud API for Device Recognition which can be requested on our website: https://app.fing.com/internet/business/devrecog/trial.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "app.fing.com",
-          "description": "The Fing web application that gives you an overview of all monitored networks",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "Fing desktop",
-          "description": "The free Fing App to identify connected devices, troubleshoot network and device issues, detect network intruders and run Wi-Fi and internet speed tests anywhere. It can be downloaded here: http://app.fing.com/app",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "www.fing.com*",
-          "description": "Always use \"intigriti.me\" address for any web form",
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
     "id": "523f9195-ff18-4855-8b31-406b2c87e609",
     "name": "Fluvius",
     "company_handle": "fluvius",
@@ -6062,12 +5756,6 @@
         },
         {
           "type": "url",
-          "endpoint": "webwinkel.parool.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
           "endpoint": "www.parool.nl",
           "description": "excluding\n* parool.nl/service\n* parool.nl/inloggen\n* parool.nl/login\n* parool.nl/registreren",
           "impact": "Tier 2"
@@ -6162,6 +5850,12 @@
           "endpoint": "https://hex.tech",
           "description": null,
           "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://bugbounty.hex.tech",
+          "description": null,
+          "impact": "Tier 1"
         }
       ],
       "out_of_scope": []
@@ -6281,12 +5975,6 @@
         {
           "type": "url",
           "endpoint": "myaccount.humo.be",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "shop.humo.be",
           "description": null,
           "impact": "Tier 2"
         },
@@ -10037,6 +9725,66 @@
           "impact": "Out of scope"
         }
       ]
+    }
+  },
+  {
+    "id": "73777d40-cbe2-4ab4-b352-2c37002e4410",
+    "name": "Partena Professional VDP",
+    "company_handle": "partenaprofessional",
+    "handle": "partenaprofessionalvdp",
+    "url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.minggo.io",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.brightstaffing.be",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.infino.be",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.parentia.be",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.easypay-group.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.partena-professional.be",
+          "description": null,
+          "impact": "Tier 2"
+        }
+      ],
+      "out_of_scope": []
     }
   },
   {
@@ -14611,18 +14359,6 @@
         },
         {
           "type": "url",
-          "endpoint": "shop.trouw.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "webwinkel.trouw.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
           "endpoint": "www.trouw.nl",
           "description": "excluding\n* trouw.nl/service\n* trouw.nl/inloggen\n* trouw.nl/login\n* trouw.nl/registreren",
           "impact": "Tier 2"
@@ -15415,7 +15151,7 @@
         {
           "type": "wildcard",
           "endpoint": "github.com/uphold/*",
-          "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold’s ecosystem.\n\nSecurity testing should focus on identifying misconfigurations, exposed sensitive information, or vulnerabilities that could impact Uphold’s security posture.\n\nWe are willing to give bonuses for any impactful issues found across our repositories, provided we agree on their severity and relevance. Please note that third-party dependencies are out of scope unless the issue is caused by a misconfiguration or security oversight by Uphold.",
+          "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold’s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope.",
           "impact": "Tier 3"
         },
         {
