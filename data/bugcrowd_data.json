@@ -6548,165 +6548,165 @@
       "in_scope": [
         {
           "type": "website",
-          "target": "*.meraki.com",
+          "target": "████████████",
           "uri": null,
-          "name": "*.meraki.com",
+          "name": "████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "*.ikarem.io",
+          "target": "███████████",
           "uri": null,
-          "name": "*.ikarem.io",
+          "name": "███████████",
           "ipAddress": null
         },
         {
           "type": "other",
-          "target": "Cisco Meraki Systems Manager",
+          "target": "████████████████████████████",
           "uri": null,
-          "name": "Cisco Meraki Systems Manager",
+          "name": "████████████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "*.network-auth.com",
+          "target": "██████████████████",
           "uri": null,
-          "name": "*.network-auth.com",
+          "name": "██████████████████",
           "ipAddress": null
         },
         {
           "type": "ios",
-          "target": "Cisco Meraki Dashboard Mobile Application (iOS and Android)",
+          "target": "███████████████████████████████████████████████████████████",
           "uri": null,
-          "name": "Cisco Meraki Dashboard Mobile Application (iOS and Android)",
+          "name": "███████████████████████████████████████████████████████████",
           "ipAddress": null
         },
         {
           "type": "hardware",
-          "target": "Cisco Campus Gateways",
-          "uri": "",
-          "name": "Cisco Campus Gateways",
+          "target": "█████████████████████",
+          "uri": null,
+          "name": "█████████████████████",
           "ipAddress": ""
         },
         {
           "type": "hardware",
-          "target": "Cisco Catalyst 9200L Series Switches (Cloud-Managed)",
-          "uri": "",
-          "name": "Cisco Catalyst 9200L Series Switches (Cloud-Managed)",
+          "target": "████████████████████████████████████████████████████",
+          "uri": null,
+          "name": "████████████████████████████████████████████████████",
           "ipAddress": ""
         },
         {
           "type": "hardware",
-          "target": "Cisco Meraki MX & Z Series Security Appliances (Including vMX)",
+          "target": "██████████████████████████████████████████████████████████████",
           "uri": null,
-          "name": "Cisco Meraki MX & Z Series Security Appliances (Including vMX)",
+          "name": "██████████████████████████████████████████████████████████████",
           "ipAddress": null
         },
         {
           "type": "hardware",
-          "target": "Cisco Meraki MS Switches",
+          "target": "████████████████████████",
           "uri": null,
-          "name": "Cisco Meraki MS Switches",
+          "name": "████████████████████████",
           "ipAddress": null
         },
         {
           "type": "hardware",
-          "target": "Cisco Meraki MR Access Points",
+          "target": "█████████████████████████████",
           "uri": null,
-          "name": "Cisco Meraki MR Access Points",
+          "name": "█████████████████████████████",
           "ipAddress": null
         },
         {
           "type": "hardware",
-          "target": "Cisco Meraki MV Smart Cameras",
+          "target": "█████████████████████████████",
           "uri": null,
-          "name": "Cisco Meraki MV Smart Cameras",
+          "name": "█████████████████████████████",
           "ipAddress": null
         },
         {
           "type": "hardware",
-          "target": "Cisco Meraki MG Fixed Wireless Access Devices",
-          "uri": "",
-          "name": "Cisco Meraki MG Fixed Wireless Access Devices",
+          "target": "█████████████████████████████████████████████",
+          "uri": null,
+          "name": "█████████████████████████████████████████████",
           "ipAddress": ""
         }
       ],
       "out_of_scope": [
         {
           "type": "website",
-          "target": "merakipartners.com",
+          "target": "██████████████████",
           "uri": null,
-          "name": "merakipartners.com",
+          "name": "██████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "developers.meraki.com",
+          "target": "█████████████████████",
           "uri": null,
-          "name": "developers.meraki.com",
+          "name": "█████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "smhelp.meraki.com",
+          "target": "█████████████████",
           "uri": null,
-          "name": "smhelp.meraki.com",
+          "name": "█████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "community.meraki.com",
+          "target": "████████████████████",
           "uri": null,
-          "name": "community.meraki.com",
+          "name": "████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "community-staging.meraki.com",
+          "target": "████████████████████████████",
           "uri": null,
-          "name": "community-staging.meraki.com",
+          "name": "████████████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "*.cisco.com",
-          "uri": "",
-          "name": "*.cisco.com",
+          "target": "███████████",
+          "uri": null,
+          "name": "███████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "meraki.cisco.com/form/contact",
-          "uri": "",
-          "name": "meraki.cisco.com/form/contact",
+          "target": "█████████████████████████████",
+          "uri": null,
+          "name": "█████████████████████████████",
           "ipAddress": null
         },
         {
           "type": "api",
-          "target": "Customer API Keys",
-          "uri": "",
-          "name": "Customer API Keys",
+          "target": "█████████████████",
+          "uri": null,
+          "name": "█████████████████",
           "ipAddress": null
         },
         {
           "type": "hardware",
-          "target": "Meraki MC Phones",
-          "uri": "",
-          "name": "Meraki MC Phones",
+          "target": "████████████████",
+          "uri": null,
+          "name": "████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "documentation.meraki.com",
-          "uri": "",
-          "name": "documentation.meraki.com",
+          "target": "████████████████████████",
+          "uri": null,
+          "name": "████████████████████████",
           "ipAddress": ""
         },
         {
           "type": "website",
-          "target": "*.workflows.meraki.com",
+          "target": "██████████████████████",
           "uri": null,
-          "name": "*.workflows.meraki.com",
+          "name": "██████████████████████",
           "ipAddress": ""
         }
       ]
@@ -28959,193 +28959,193 @@
       "in_scope": [
         {
           "type": "website",
-          "target": "https://manager.thefork.com",
-          "uri": "https://manager.thefork.com",
-          "name": " manager.thefork.com",
-          "ipAddress": null
-        },
-        {
-          "type": "ios",
-          "target": "https://apps.apple.com/app/thefork-manager-neo/id1295795281",
-          "uri": "https://apps.apple.com/app/thefork-manager-neo/id1295795281",
-          "name": "TheFork Manager iOS App",
-          "ipAddress": null
-        },
-        {
-          "type": "android",
-          "target": "https://play.google.com/store/apps/details?id=com.lafourchette.tfm3",
-          "uri": "https://play.google.com/store/apps/details?id=com.lafourchette.tfm3",
-          "name": "TheFork Manager Android App",
-          "ipAddress": null
-        },
-        {
-          "type": "website",
-          "target": "https://widget.thefork.com",
-          "uri": "https://widget.thefork.com",
-          "name": "widget.thefork.com",
-          "ipAddress": ""
-        },
-        {
-          "type": "api",
-          "target": "https://api.thefork.io",
-          "uri": "https://api.thefork.io",
-          "name": "api.thefork.io",
-          "ipAddress": null
-        },
-        {
-          "type": "website",
-          "target": "https://secure.thefork.com",
-          "uri": "https://secure.thefork.com",
-          "name": "secure.thefork.com",
-          "ipAddress": null
-        },
-        {
-          "type": "website",
-          "target": "https://payment.lafourchette.com",
-          "uri": "https://payment.lafourchette.com",
-          "name": "payment.lafourchette.com",
-          "ipAddress": null
-        },
-        {
-          "type": "website",
-          "target": "https://www.theforkmanager.com",
-          "uri": "https://www.theforkmanager.com",
-          "name": "TheFork Manager Blog",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
-          "target": "https://www.thefork.com",
+          "target": "████████████████████",
           "uri": null,
-          "name": "https://www.thefork.com",
+          "name": "████████████████████",
           "ipAddress": null
         },
         {
           "type": "ios",
-          "target": "https://apps.apple.com/app/thefork-restaurants-bookings/id424850908",
-          "uri": "https://apps.apple.com/app/thefork-restaurants-bookings/id424850908",
-          "name": "TheFork iOS App",
+          "target": "███████████████████████",
+          "uri": null,
+          "name": "███████████████████████",
           "ipAddress": null
         },
         {
           "type": "android",
-          "target": "https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette",
-          "uri": "https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette",
-          "name": "TheFork Android App",
+          "target": "███████████████████████████",
+          "uri": null,
+          "name": "███████████████████████████",
           "ipAddress": null
         },
         {
-          "type": "api",
-          "target": "https://api.thefork.com",
-          "uri": "https://api.thefork.com",
-          "name": "https://api.thefork.com",
-          "ipAddress": null
+          "type": "website",
+          "target": "██████████████████",
+          "uri": null,
+          "name": "██████████████████",
+          "ipAddress": ""
         },
         {
           "type": "api",
-          "target": "https://api-ws.thefork.com",
-          "uri": "https://api-ws.thefork.com",
-          "name": "https://api-ws.thefork.com",
+          "target": "██████████████",
+          "uri": null,
+          "name": "██████████████",
+          "ipAddress": null
+        },
+        {
+          "type": "website",
+          "target": "██████████████████",
+          "uri": null,
+          "name": "██████████████████",
+          "ipAddress": null
+        },
+        {
+          "type": "website",
+          "target": "████████████████████████",
+          "uri": null,
+          "name": "████████████████████████",
+          "ipAddress": null
+        },
+        {
+          "type": "website",
+          "target": "████████████████████",
+          "uri": null,
+          "name": "████████████████████",
           "ipAddress": ""
         },
         {
           "type": "website",
-          "target": "https://m.thefork.com",
-          "uri": "https://m.thefork.com",
-          "name": "https://m.thefork.com",
+          "target": "███████████████████████",
+          "uri": null,
+          "name": "███████████████████████",
+          "ipAddress": null
+        },
+        {
+          "type": "ios",
+          "target": "███████████████",
+          "uri": null,
+          "name": "███████████████",
+          "ipAddress": null
+        },
+        {
+          "type": "android",
+          "target": "███████████████████",
+          "uri": null,
+          "name": "███████████████████",
+          "ipAddress": null
+        },
+        {
+          "type": "api",
+          "target": "███████████████████████",
+          "uri": null,
+          "name": "███████████████████████",
+          "ipAddress": null
+        },
+        {
+          "type": "api",
+          "target": "██████████████████████████",
+          "uri": null,
+          "name": "██████████████████████████",
+          "ipAddress": ""
+        },
+        {
+          "type": "website",
+          "target": "█████████████████████",
+          "uri": null,
+          "name": "█████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "https://blog.thefork.com/",
-          "uri": "https://blog.thefork.com/",
-          "name": "https://blog.thefork.com/",
+          "target": "█████████████████████████",
+          "uri": null,
+          "name": "█████████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "https://*.tools.thefork.tech",
-          "uri": "https://*.tools.thefork.tech",
-          "name": "*.tools.thefork.tech",
+          "target": "████████████████████",
+          "uri": null,
+          "name": "████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "https://www.restaurant-information.com",
-          "uri": "https://www.restaurant-information.com",
-          "name": "www.restaurant-information.com",
+          "target": "██████████████████████████████",
+          "uri": null,
+          "name": "██████████████████████████████",
           "ipAddress": null
         }
       ],
       "out_of_scope": [
         {
           "type": "api",
-          "target": "*.myfourchette.com",
+          "target": "██████████████████",
           "uri": null,
-          "name": "*.myfourchette.com",
+          "name": "██████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "www.myfourchette.com",
+          "target": "████████████████████",
           "uri": null,
-          "name": "www.myfourchette.com",
+          "name": "████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "website.theforkmanager.com",
+          "target": "██████████████████████████",
           "uri": null,
-          "name": "website.theforkmanager.com",
+          "name": "██████████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "*.lafourchette.rest ",
+          "target": "████████████████████",
           "uri": null,
-          "name": "*.lafourchette.rest ",
+          "name": "████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "login.theforkmanager.com",
+          "target": "████████████████████████",
           "uri": null,
-          "name": "login.theforkmanager.com",
+          "name": "████████████████████████",
           "ipAddress": null
         },
         {
           "type": "other",
-          "target": "developer.thefork.io",
-          "uri": "",
-          "name": "developer.thefork.io",
+          "target": "████████████████████",
+          "uri": null,
+          "name": "████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "https://*.eltenedor.*",
-          "uri": "",
-          "name": "https://*.eltenedor.*",
+          "target": "█████████████████████",
+          "uri": null,
+          "name": "█████████████████████",
           "ipAddress": null
         },
         {
           "type": "website",
-          "target": "https://www.thefork.*",
-          "uri": "",
-          "name": "https://www.thefork.*",
+          "target": "█████████████████████",
+          "uri": null,
+          "name": "█████████████████████",
           "ipAddress": ""
         },
         {
           "type": "website",
-          "target": "module.thefork.com",
-          "uri": "",
-          "name": "module.thefork.com",
+          "target": "██████████████████",
+          "uri": null,
+          "name": "██████████████████",
           "ipAddress": ""
         },
         {
           "type": "website",
-          "target": "https://www.lafourchette.com",
-          "uri": "",
-          "name": "https://www.lafourchette.com",
+          "target": "████████████████████████████",
+          "uri": null,
+          "name": "████████████████████████████",
           "ipAddress": null
         }
       ]
