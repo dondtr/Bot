@@ -16285,6 +16285,13 @@
         },
         {
           "type": "website",
+          "target": "https://apps.connect.monash.edu/apex/",
+          "uri": "https://apps.connect.monash.edu/apex/",
+          "name": "apps.connect.monash.edu/apex/",
+          "ipAddress": ""
+        },
+        {
+          "type": "website",
           "target": "https://connect.monash.edu",
           "uri": "https://connect.monash.edu",
           "name": "connect.monash.edu",
@@ -18516,6 +18523,13 @@
           "target": "*.dev.octopus.com",
           "uri": "",
           "name": "*.dev.octopus.com",
+          "ipAddress": ""
+        },
+        {
+          "type": "other",
+          "target": "roadmap.octopus.com",
+          "uri": "",
+          "name": "roadmap.octopus.com",
           "ipAddress": ""
         }
       ]
