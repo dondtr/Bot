@@ -135,7 +135,7 @@
       "currency": "EUR"
     },
     "max_bounty": {
-      "value": 3000,
+      "value": 8000,
       "currency": "EUR"
     },
     "targets": {
@@ -158,137 +158,57 @@
     }
   },
   {
-    "id": "30f445f7-ca4c-4130-9434-49add5c6ac74",
-    "name": "Algemeen Dagblad",
-    "company_handle": "dpgm",
-    "handle": "algemeendagblad",
-    "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+    "id": "611efbaa-333e-4b7c-a3c0-89665abd3fe3",
+    "name": "Altera",
+    "company_handle": "altera",
+    "handle": "altera",
+    "url": "https://www.intigriti.com/programs/altera/altera/detail",
     "status": "open",
     "confidentiality_level": "public",
     "tacRequired": false,
     "twoFactorRequired": false,
     "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2200,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "myaccount.ad.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl",
-          "description": "excluding\n* ad.nl/service\n* ad.nl/inloggen\n* ad.nl/login\n* ad.nl/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl/abonnementen",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.ad.nl",
-          "description": "excluding abonnement.ad.nl",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "actie.ad.nl",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
-    "id": "badcb3b0-34be-4bd1-9186-7678aa5b5d17",
-    "name": "Allegro",
-    "company_handle": "allegro",
-    "handle": "allegrobugbounty",
-    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 100,
-      "currency": "EUR"
+      "value": 500,
+      "currency": "USD"
     },
     "max_bounty": {
       "value": 4000,
-      "currency": "EUR"
+      "currency": "USD"
     },
     "targets": {
       "in_scope": [
         {
-          "type": "wildcard",
-          "endpoint": "*.allegro.cz.allegrosandbox.pl",
-          "description": "Allegro sandbox environment for the Czech Republic.",
-          "impact": "Tier 2"
+          "type": "device",
+          "endpoint": "Firmware",
+          "description": "SDM Firmware developed by Altera that executes within our FPGA products regardless of the storage media.   **Excludes** any software that executes the Hard Processor Subsystem (HPS), or any software that executes on an embedded processor instantiated in soft-logic within the FPGA by a customer, like the Arm Trusted firmware.",
+          "impact": "Tier 1"
         },
         {
-          "type": "wildcard",
-          "endpoint": "*.allegro.pl.allegrosandbox.pl",
-          "description": "The main sandbox environment that replicates Allegro production. For more information please visit [developer website](https://developer.allegro.pl/tutorials/basic-information-VL6YelvVKTn#test-environment).",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.sk.allegrosandbox.pl",
-          "description": "Allegro sandbox environment for Slovakia.",
-          "impact": "Tier 2"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.cz",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.pl",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.sk",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegrogroup.com",
-          "description": null,
-          "impact": "Out of scope"
+          "type": "device",
+          "endpoint": "Hardware",
+          "description": "FPGA Integrated Circuit hardware.   This may includes both a base FPGA and any associated co-packaged integrated circuits.",
+          "impact": "Tier 1"
         },
         {
           "type": "other",
-          "endpoint": "Any production website owned by Allegro not listed in Domains",
-          "description": null,
-          "impact": "Out of scope"
+          "endpoint": "FPGA Solution Development Tools and Utilities",
+          "description": "Tools developed by Altera such as the Quartus Tool Suite used by customers to develop a solution that may comprise software, soft-logic that is hosted within an Altera FPGA device.   Also includes various Altera authored supporting utilities used to manage deployment of customer designs to Altera FPGAs.",
+          "impact": "No Bounty"
+        },
+        {
+          "type": "other",
+          "endpoint": "Software",
+          "description": "Altera Developed Device Drivers that execute on a host computer that is connected to an Altera FPGA, used to manage or control the FPGA or any functions implemented by the customer within the FPGA.\nIssues reported in the **ARM trusted Firmware** or in the **Linux kernel** are in this no bounty category.",
+          "impact": "No Bounty"
+        },
+        {
+          "type": "other",
+          "endpoint": "Non Altera Products",
+          "description": "Any elements of a complete customer solution developed by entities other than Altera that may be included in a final customer solution.   Reports relating to such entities may be reported via the Altera Bug Bounty Program, but are not eligible for bounty payments.",
+          "impact": "No Bounty"
         }
-      ]
+      ],
+      "out_of_scope": []
     }
   },
   {
@@ -358,42 +278,6 @@
           "endpoint": "https://tuerenhandbuch.garant.de",
           "description": "Manual of several door products",
           "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
-    "id": "0acb1a74-c545-4941-ae57-7ca5fad9d449",
-    "name": "Arm",
-    "company_handle": "arm",
-    "handle": "arm",
-    "url": "https://www.intigriti.com/programs/arm/arm/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 500,
-      "currency": "USD"
-    },
-    "max_bounty": {
-      "value": 20000,
-      "currency": "USD"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "other",
-          "endpoint": "Firmware: Mali Command Stream Frontend (CSF) Firmware",
-          "description": "#### Arm GPU Firmware running on the Command Stream Frontend (CSF): 'CSFFW' (`mali_csffw.bin`)\n\nOnly vulnerabilities that are exploitable through userspace mapped Command Buffers, and/or Kbase syscalls available to unprivileged userspace attackers (in EL0) are in scope.\n\nNote: the version of 'CSFFW' used must be matched to your device:\n- Its version must match the Kbase driver version in use.\n- It must be the correct variant of CSFFW for the device's GPU.\n\nThe version of CSFFW that comes on a compatible device will satisfy this, providing the device has the latest available security updates installed.\n",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Software: Mali GPU Kernel Driver",
-          "description": "#### Arm Mali GPU Kernel Driver 'Kbase' (`mali_kbase.ko`)\n\nIn scope versions of the Arm Kbase driver version are:\n- The latest Arm Bifrost, Valhall, or 5th Gen GPU Kernel driver versions, as found on <https://developer.arm.com/downloads/-/mali-drivers/> or, \n- Arm Bifrost, Valhall, or 5th Gen GPU Kernel driver versions r49p1 and above that are running on devices supported by the OEM and have latest available security patches applied.\n\nOnly vulnerabilities that are exploitable through syscalls available to unprivileged userspace attackers (in EL0) are in scope.\n\nUse of the following configuration options is allowed. The use of other options is out of scope and may only be used during investigation.\n\n#### Kbase Build Configuration\nMali Kbase Default KConfig Build Options are used.\n\nThe following must specifically be set:\n- `CONFIG_MALI_DEBUG=n`\n\nAdditionally, the following options may be changed:\n- `CONFIG_MALI_CSF_SUPPORT=y` or `n` (please refer to FAQ for which setting must be used)\n- `CONFIG_MALI_EXPERT=y` or `n`\n- `CONFIG_LARGE_PAGE_SUPPORT=y` or `n`\n- `CONFIG_MALI_TRACE_POWER_GPU_WORK_PERIOD=y` or `n`\n- `CONFIG_MALI_NO_MALI`, either:\n  - `=n` (default)\n  - `=y`, (excludes vulnerabilities in the \"dummy model\" code itself)\n\n#### Kbase Dynamic Configuration\nThe default module parameter settings must be used.\n\nAdditionally, the following option(s) may be changed (chosen at 'insmod' time) :\n- `kbase_page_migration_enabled`\n",
-          "impact": "Tier 3"
         }
       ],
       "out_of_scope": []
@@ -3197,79 +3081,6 @@
     }
   },
   {
-    "id": "806f54d7-a85d-40bd-82cc-f09c1a500f28",
-    "name": "DPG Media",
-    "company_handle": "dpgm",
-    "handle": "dpgmedia",
-    "url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 500,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.dpgmedia.be",
-          "description": "excluding\n* login.dpgmedia.be",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dpgmedia.nl",
-          "description": "excluding\n* login.dpgmedia.nl",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Any related DPG media domain",
-          "description": "_Only applicable to domains that are **100% owned by DPG**.  \nFor example, projects that are partly owned by DPG and where DPG media is not responsible for the IT infrastructure are **not** in scope._\n\nYou can easily validate based on Domain Whois:\n\nDe Persgroep Publishing nv\nBrusselstesteenweg 347\n1730 Asse\nBelgië\n\nDPG Media Services NV \nMediaplein 1 \n2018 Antwerpen \nBelgium",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "visitors.dpgmedia.be",
-          "description": "Issues related to Zendesk beyond our control are Out of Scope",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Qualifio Subdomains",
-          "description": "Any domain that has a CNAME to a Qualifio application.\nSaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "actie.*.*",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "cadeau.videoland.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "9b5d8125-aab2-4e21-95db-3ed543c003de",
     "name": "Dashlane Vulnerability Disclosure Program",
     "company_handle": "dashlane",
@@ -4045,7 +3856,7 @@
       "currency": "EUR"
     },
     "max_bounty": {
-      "value": 540,
+      "value": 270,
       "currency": "EUR"
     },
     "targets": {
@@ -5235,265 +5046,6 @@
           "type": "url",
           "endpoint": "https://www.hrs.com/deals/",
           "description": null,
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
-    "id": "e85b4b33-7785-43b5-a5aa-5bcd226688b4",
-    "name": "Here Technologies",
-    "company_handle": "heretechnologies",
-    "handle": "heretechnologies",
-    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 0,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "ios",
-          "endpoint": "HERE WeGo iOS",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "HERE WeGo Android",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "registry.service.api.platform.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.data.api.platform.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.metrics.platform.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.platform.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "search.hereapi.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "transit.hereapi.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vector.hereapi.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "mobilitygraph.hereapi.com",
-          "description": "Including, but not limited to, following applications:\nhttps://predictor.mobilitygraph.hereapi.com/\nhttps://profile.mobilitygraph.hereapi.com/\nhttps://subscription.mobilitygraph.hereapi.com/",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.router.hereapi.com",
-          "description": "Including, but not limited to, following applications:\nhttps://matrix.router.hereapi.com/\nhttps://subp-als.matrix.router.hereapi.com/v8/matrix\nhttps://transit.router.hereapi.com/\nhttps://intermodal.router.hereapi.com/",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.subp-router.hereapi.com",
-          "description": "Including, but not limited to, following application:\nhttps://vip-als.subp-router.hereapi.com/",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.hereapi.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "account.api.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "account.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "listing.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "mapcreator.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.scbe.api.here.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.here.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "xyz.api.here.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "api.naksha.here.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "interactive.data.api.platform.here.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "other",
-          "endpoint": "Leaked/Compromised Employee Credentials",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Leaked Service Credentials",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "All other related services owned by HERE",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
-    "id": "5c7a8f79-a23b-4367-a2c6-63a2d48586ee",
-    "name": "Het Laatste Nieuws",
-    "company_handle": "dpgm",
-    "handle": "hetlaatstenieuws",
-    "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2200,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "hln.be/inloggen",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "hln.be/login",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "hln.be/registreren",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "hln.be",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "myaccount.hln.be",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.hln.be",
-          "description": "excluding\n* hln.be/service\n* hln.be/inloggen\n* hln.be/login\n* hln.be/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.hln.be",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "actie.hln.be",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "hln.be/service",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
           "impact": "Out of scope"
         }
       ]
@@ -7121,79 +6673,6 @@
     }
   },
   {
-    "id": "43c4b274-ccbd-4ea2-8047-d40b0b4205ac",
-    "name": "Libelle",
-    "company_handle": "dpgm",
-    "handle": "libelle",
-    "url": "https://www.intigriti.com/programs/dpgm/libelle/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2200,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "www.libelle.nl",
-          "description": "excluding\n* libelle.nl/service\n* libelle.nl/inloggen\n* libelle.nl/login\n* libelle.nl/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.libelle.nl",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "libelle.nl/inloggen",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "libelle.nl/login",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "libelle.nl/registreren",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "libelle.nl/service",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "actie.libelle.nl",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "9889b03a-9d1e-44fd-b635-af6e8bd72950",
     "name": "Liferay VDP",
     "company_handle": "liferay",
@@ -8642,109 +8121,6 @@
     }
   },
   {
-    "id": "23f5d877-7948-4740-830c-393e66753fc4",
-    "name": "Monzo Public Bug Bounty Program",
-    "company_handle": "monzobank",
-    "handle": "monzopublicbugbountyprogram",
-    "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "GBP"
-    },
-    "max_bounty": {
-      "value": 12500,
-      "currency": "GBP"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.monzo.com",
-          "description": "The crux of Monzo where the APIs live as well as Monzo Business. Excludes the main website (like `monzo.com`/`www.monzo.com`).",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.prod-ffs.io",
-          "description": "Where our internet-facing services are accessed",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "ios",
-          "endpoint": "1052238659",
-          "description": "The public seed of the Monzo app on iOS",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "co.uk.getmondo",
-          "description": "The public seed of the Monzo app on Android",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.monzo.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "monzo.com",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*/p2p/*",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*/contact-discovery/*",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*/inbound-p2p/*",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.monzo.me",
-          "description": "Houses the services for the pay me/request payment feature",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "community.monzo.com",
-          "description": "We use a third-party, Discourse for our community forums. Third-parties are out of scope for our programs.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "login.internal.monzo.com",
-          "description": "This is our connection to Okta for internal authentication. Third-parties are out of scope for our programs. ",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "monzo.me",
-          "description": "Monzo.me is a service that allows Monzo users to easily receive money from others via a personalised link, even if the sender doesn't have a Monzo account.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "13e4f5c9-5d05-4b55-b957-b036854c6ec6",
     "name": "NVIDIA Public Bug Bounty",
     "company_handle": "nvidia",
@@ -9037,121 +8413,6 @@
         }
       ],
       "out_of_scope": []
-    }
-  },
-  {
-    "id": "2a8404d4-25b6-45f4-96b5-be2b2aea01d1",
-    "name": "Nexuzhealth",
-    "company_handle": "nexuzhealth",
-    "handle": "nexuzhealth",
-    "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2500,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "android",
-          "endpoint": "be.nexuzhealth.mobile.cpv",
-          "description": "[CPV](https://play.google.com/store/apps/details?id=be.nexuzhealth.mobile.cpv)\nThis application is only to be used by personnel responsible for transport of patients. No logon information will be given.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "be.nexuzhealth.mobile.kws",
-          "description": "[KWS Companion](https://play.google.com/store/apps/details?id=be.nexuzhealth.mobile.kws)\nThis application is only to be used by healthcare professionals. No logon information will be given.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "be.nexuzhealth.mobile.mynexuz",
-          "description": "[mynexuzhealth](https://play.google.com/store/apps/details?id=be.nexuzhealth.mobile.mynexuz)\nThis application is intended to be used by patients in order to consult their medical data, their doctors appointments and more. Login: see below.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "kws-companion/id1342124012",
-          "description": "[KWS Companion](https://apps.apple.com/be/app/kws-companion/id1342124012)\nThis application is only to be used by healthcare professionals. No logon information will be given.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "mynexuz.be",
-          "description": "This website is intended to be used by patients in order to consult their private data, their doctors & appointments and more. Login: see below.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "mynexuzhealth/id1459856321",
-          "description": "[mynexuzhealth](https://apps.apple.com/be/app/mynexuzhealth/id1459856321)\nThis application is intended to be used by patients in order to consult their medical data, their doctors appointments and more. Login: see below.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "liquidfiles.nexuzhealth.com",
-          "description": "Our large and secure file transfer solution",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.nexuzhealth.*",
-          "description": null,
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "static.nexuzhealth.com",
-          "description": "Please check the UZ Leuven public program.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "android",
-          "endpoint": "pro.nexuzhealth.hn",
-          "description": "Android App: nexuzhealth pro",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "nexuzhealth.atlassian.net",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "ios",
-          "endpoint": "nexuzhealth-pro/id1623165353",
-          "description": "iOS App: nexuzhealth pro",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "media.nexuzhealth.be",
-          "description": "Please check the **UZ Leuven** public program",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "idp-contact.nexuzhealth.be",
-          "description": "Please check the **UZ Leuven** public program",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.nexuzhealth.pro",
-          "description": "Platform for healthcare providers (nexuzhealth pro)",
-          "impact": "Out of scope"
-        }
-      ]
     }
   },
   {
@@ -11454,79 +10715,6 @@
     }
   },
   {
-    "id": "a5bd8905-a802-41c7-b31d-03d5f521f876",
-    "name": "Salto Home Solutions",
-    "company_handle": "saltosystems",
-    "handle": "saltohomesolutions",
-    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 5,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "staging.api.danalock.com",
-          "description": "# Environment Prefixing Policy\nOur API endpoints are identified by a specific prefix in the URL to distinguish between development tiers:\n\n* Production: api.domain.com (Base URL)\n* Staging: staging.api.domain.com (Prefix: staging.)\n* Development: dev.api.domain.com (Prefix: dev.)\n\nProduction Environment: https://api.danalock.com\nStaging Environment: https://staging.api.danalock.com\nDevelopment Environment: https://dev.api.danalock.com\n\n**Please use the staging environment! We have provided user and lock for only the staging part, and we would very much like to avoid any and all disruption to the live enviorment!**\n\n# Here is how you can get access to staging api\n\n```\ncurl --request POST \\\n  --url https://staging.api.danalock.com/oauth2/token \\\n  --header 'Content-Type: application/x-www-form-urlencoded' \\\n  --data client_id=danalock-web \\\n  --data grant_type=password \\\n  --data username=shs-intigriti@saltosystems.com \\\n  --data password=FxaK7Q27E3airx1\n```\n\nLogin: shs-intigriti@saltosystems.com / FxaK7Q27E3airx1\nhttps://staging.my.danalock.com/\n\nDanapad: E0:CB:05:75:8A:21\nDanabridge: 5C:E4:B4:1B:54:0C\nDanalock: B9:22:D8:5C:8E:0B\n\nYou could also create your own staging account and insert username + password into the CURL command instead of the designated user, but only the one we provide will have a lock, pad & brigde connected to the user. A Danalock V3 has been made available for testing. It has the Danabridge accessory added as well. The placement is our office and connection is our guest WiFi.\n\n*We have experienced that the test equipment and accounts we provide have had lock and accessories removed, and passwords changed and so on. This is likely not malicious, but if it happens or if you notice it, please inform us, and we will reset them to match the description.*\n\n# Create a staging account\nIf you want to you can create your own account of course:\n\nGo to https://staging.my.danalock.com/\nClick Sign-in\nClick “Create Account”\nEnter email and password.\n\nFurther information regarding api operations for danaserver & brigde has been attached as .md files in the \"In scope\" section.",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "android",
-          "endpoint": "Danalock Android",
-          "description": "Danalock main app for Android costumers.\n\nhttps://play.google.com/store/apps/details?id=com.danalock.wormhole&hl=da\n\nFrom version 3.0 of both Android and iOS Wormhole, it’s possible to change Danaserver environment in the app. From the login screen: Toggle the custom backend option by tapping the corners of the screen like this:\n\nUR UR DL DR UL UL DL DR",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "Danalock IOS",
-          "description": "Danalock main app for IOS costumers.\n\nhttps://apps.apple.com/dk/app/danalock/id1606883818?l=da\n\nFrom version 3.0 of both Android and iOS Wormhole, it’s possible to change Danaserver environment in the app. From the login screen: Toggle the custom backend option by tapping the corners of the screen like this:\n\nUR UR DL DR UL UL DL DR",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://danalock.com/",
-          "description": "Danalock main webiste for costumers.",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://staging.airbnb.danalock.com/login",
-          "description": "The Danalock-Airbnb partnership enables automated, keyless entry for guests by automatically generating, updating, and deleting unique PIN codes for the Danapad V3 based on Airbnb booking dates.\n\nYou can find this in https://staging.danalock.com/login in the top right corner.\n\nA Danalock V3 has been made avalible for testing. It has the Danabridge accessory added as well. The placement is our office and connection is our guest WiFi.\n\nLogin: shs-intigriti@saltosystems.com / FxaK7Q27E3airx1\nhttps://staging.danalock.com/login\nhttps://staging.airbnb.danalock.com/login",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://api.danalock.com/swagger/index.html",
-          "description": "DanaServer API is documented using Swagger tool.\nThe URL shows the current production API documentation.\nWe may award a bonus for Swagger related findings depending on the business impact.",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "https://api.danalock.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://dev.api.danalock.com",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "8ae2027e-eba1-4b17-a7f6-9da683b2f6c7",
     "name": "Salto Vulnerability Disclosure ",
     "company_handle": "saltosystems",
@@ -11773,42 +10961,6 @@
           "endpoint": "Signicat VideoID and SignatureID",
           "description": "Signicat’s VideoID identity verification and SignatureID electronic-signature services, including their Signicat-operated web and API components. These services may be hosted on ElectronicID domains or accessed through customer integrations. Report vulnerabilities in the Signicat-operated services under this asset.",
           "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
-    "id": "4352dcef-dfc5-4d74-8fd8-9bef5aa16f18",
-    "name": "Skoda Auto Bug Bounty Program",
-    "company_handle": "skodaauto",
-    "handle": "skodaautoprivatebugbountyprogram",
-    "url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 200,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 5000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "ios",
-          "endpoint": "https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "cz.skodaauto.myskoda",
-          "description": null,
-          "impact": "Tier 2"
         }
       ],
       "out_of_scope": []
@@ -14458,206 +13610,6 @@
         }
       ],
       "out_of_scope": []
-    }
-  },
-  {
-    "id": "3219ed72-e563-458d-aafd-9ce8ca4e3087",
-    "name": "VRT",
-    "company_handle": "vrtnv",
-    "handle": "vrtnv",
-    "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 100,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "other",
-          "endpoint": "API's",
-          "description": "*  vrt.be/vrtnu-api/graphql/v1\n*  vrt.be/vrtnu-api/graphql/public/v1\n*  vrtnws-api.vrt.be\n*  api.sporza.be",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Sockets",
-          "description": "* wss://messaging.vrt.be/",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Mobile Applications",
-          "description": "[VRT MAX iOS App](https://apps.apple.com/us/app/vrt-max/id1337574835)\n[VRT MAX Android App](https://play.google.com/store/apps/details?id=be.vrt.vrtnu)\n[VRT NWS iOS App](https://apps.apple.com/us/app/vrt-nws/id952769219)\n[VRT NWS Android App](https://play.google.com/store/apps/details?id=be.vrt.mobile.android.deredactie)\n[Sporza iOS App](https://apps.apple.com/us/app/sporza/id878339906)\n[Sporza Android App](https://play.google.com/store/apps/details?id=com.fwc2014.vrt.and)\n[Ketnet Junior iOS App](https://apps.apple.com/us/app/ketnet-junior/id1001982587)\n[Ketnet Junior Android App](https://play.google.com/store/apps/details?id=be.vrt.ketnet.ketnetjr)",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "player.vrt.be",
-          "description": "Mediaplayer implementation.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "profiel.vrt.be",
-          "description": "VRT-profile with Single Sign On implementation",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "sporza.be",
-          "description": "Sporza is the brand name for all VRT sports broadcasts on radio, television, internet and multimedia.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vrt.be/interactie/121-chat/",
-          "description": "VRT's future messaging platform. It allows users to send chat messages and images with radio-station hosts. In the future, new features will be added like video upload, polls, group chat, ...\n\nTo be able to use the messaging platform, you have to register for a VRT profile.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vrt.be/vrtmax",
-          "description": "VRT's online video platform. It allows its users to (re-)watch television programs of its brands één, Canvas and Ketnet on the internet. \n\nTo be able to fully use VRT MAX, you have to register for a VRT profile. Using all of VRT MAX's content is only possible for users with a Belgian residential address. Without the login, you can still watch the live channels.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vrt.be/vrtnws",
-          "description": "VRT NWS is the news brand of VRT. Informing the Flemish citizen is an essential part of it's job.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Brand Sites",
-          "description": "All brand sites owned by VRT.\n\nThe main site www.vrt.be and www.vrt.be/* is also \"No bounty\" (except paths in the \"in scope\" section)",
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "cds.vrt.radio",
-          "description": "The cds domain for VRT radio sites.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "innovatie.vrt.be",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "shop.*.be",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
-    "id": "981f8ca2-8ddd-48e8-b710-b6a00fba35cc",
-    "name": "VTM GO",
-    "company_handle": "dpgm",
-    "handle": "vtmgo",
-    "url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2200,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "myaccount.vtm.be",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vtm.be/vtmgo",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vtmgo.be",
-          "description": "excluding\n* vtmgo.be/service\n* vtmgo.be/inloggen\n* vtmgo.be/login\n* vtmgo.be/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.vtm.be",
-          "description": "Out of scope: shop.vtm.be",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.vtmgo.be",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "vtmgo.be/inloggen",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "vtmgo.be/login",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "vtmgo.be/registreren",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "vtmgo.be/service",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "shop.vtm.be",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "customerservice.vtm.be",
-          "description": "Issues related to Zendesk beyond our control are Out of Scope",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration**\n(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
-          "impact": "Out of scope"
-        }
-      ]
     }
   },
   {
