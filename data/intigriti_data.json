@@ -145,6 +145,12 @@
           "endpoint": "app.aikido.dev",
           "description": "This is our main application, which hosts the API as well as the front-end application.\n\nOur public API is also accessible via this host. Documentation is available here: https://apidocs.aikido.dev/.",
           "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "Aikido Device Protection",
+          "description": "Documentation: https://help.aikido.dev/aikido-device-protection/deploying-aikido-endpoint",
+          "impact": "Tier 3"
         }
       ],
       "out_of_scope": [
@@ -152,67 +158,6 @@
           "type": "wildcard",
           "endpoint": "*.aikido.dev",
           "description": null,
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
-    "id": "30f445f7-ca4c-4130-9434-49add5c6ac74",
-    "name": "Algemeen Dagblad",
-    "company_handle": "dpgm",
-    "handle": "algemeendagblad",
-    "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2200,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "myaccount.ad.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl",
-          "description": "excluding\n* ad.nl/service\n* ad.nl/inloggen\n* ad.nl/login\n* ad.nl/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl/abonnementen",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.ad.nl",
-          "description": "excluding abonnement.ad.nl",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "actie.ad.nl",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
           "impact": "Out of scope"
         }
       ]
@@ -5131,6 +5076,180 @@
     }
   },
   {
+    "id": "e85b4b33-7785-43b5-a5aa-5bcd226688b4",
+    "name": "Here Technologies",
+    "company_handle": "heretechnologies",
+    "handle": "heretechnologies",
+    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "ios",
+          "endpoint": "HERE WeGo iOS",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "android",
+          "endpoint": "HERE WeGo Android",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "registry.service.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.data.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.metrics.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "search.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "transit.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "vector.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "mobilitygraph.hereapi.com",
+          "description": "Including, but not limited to, following applications:\nhttps://predictor.mobilitygraph.hereapi.com/\nhttps://profile.mobilitygraph.hereapi.com/\nhttps://subscription.mobilitygraph.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.router.hereapi.com",
+          "description": "Including, but not limited to, following applications:\nhttps://matrix.router.hereapi.com/\nhttps://subp-als.matrix.router.hereapi.com/v8/matrix\nhttps://transit.router.hereapi.com/\nhttps://intermodal.router.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.subp-router.hereapi.com",
+          "description": "Including, but not limited to, following application:\nhttps://vip-als.subp-router.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.hereapi.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "account.api.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "account.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "listing.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "mapcreator.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.scbe.api.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "xyz.api.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.naksha.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "interactive.data.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "other",
+          "endpoint": "Leaked/Compromised Employee Credentials",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "Leaked Service Credentials",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "All other related services owned by HERE",
+          "description": null,
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
     "id": "5c7a8f79-a23b-4367-a2c6-63a2d48586ee",
     "name": "Het Laatste Nieuws",
     "company_handle": "dpgm",
@@ -6837,133 +6956,6 @@
     }
   },
   {
-    "id": "06ea3a06-58d5-4173-af0e-c2f1f98714c6",
-    "name": "Lansweeper Bug Bounty Program",
-    "company_handle": "lansweeper",
-    "handle": "lansweeper1",
-    "url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "app.lansweeper.com",
-          "description": "The cloud Platform, this also includes lecstaticcontent.lansweeper.com\n\nYou can request your trial on our website: https://www.lansweeper.com/download/ but always use \"intigriti.me\" address for any user account\n\nWith this trial you get access to our cloud platform (app.lansweeper.com) and Lansweeper Discovery.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "fb.lansweeper.com",
-          "description": "More information: https://www.lansweeper.com/product/features/integrate/flow-builder/",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "edge.lansweeper.com",
-          "description": "Domain used during the two-way sync process between the local web console (on-premises software) and the cloud platform. \n\nYou can request your trial on our website: https://www.lansweeper.com/download/ but always use \"intigriti.me\" address for any user account. You have to install the on-premises software (try on-premises software) and link this to a cloud version. With this set-up you get access to our cloud platform (app.lansweeper.com), our on-premises scanner and the sync process (edge.lansweeper.com) between these two.",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "api.lansweeper.com",
-          "description": "Data API used for integrations with our cloud platform (app.lansweeper.com). \nMore information about our Data API: https://developer.lansweeper.com/docs/data-api/get-started/welcome",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "backoffice.lansweeper.com",
-          "description": "Internal backoffice portal for cloud platform\nNo authorisation will be given",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "app.lansweeper.com/trial",
-          "description": "Demo site with demo data to test the cloud platform\n\nAlways use \"intigriti.me\" address for any web form",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "autoupdateapi.lansweeper.com",
-          "description": "API for updating on-premise software",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "docs.lansweeper.com",
-          "description": "Lansweeper's technical documentation",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "login.lansweeper.com",
-          "description": "Auth0 identitiy provider for cloud platform.\nAlways use \"intigriti.me\" address for any user account",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.lansweeper.com",
-          "description": "Always use \"intigriti.me\" address for any web form\n\n**Out of scope for this domain:**\nStore.lansweeper.com\nwww.lansweeper.com/forum\nThird-party plug-ins (e.g. Pardot - CleverBridge - Botpress)",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.lansweeper.com",
-          "description": "Any other public-facing Lansweeper related URL",
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "other",
-          "endpoint": "Lansweeper Classic",
-          "description": "Our on-premises IT asset discovery and inventory platform. Installed and run entirely within the customer's own environment.\n\nDownload and installation info: https://docs.lansweeper.com/classic/docs/install-lansweeper-on-prem\nSystem requirements: https://docs.lansweeper.com/classic/docs/lansweeper-installation-requirements",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "Lansweeper Discovery",
-          "description": "Our new Lansweeper Discovery to discover IT and OT devices. This is the default software you will get when you start a trial.\n\n* Scanner can be downloaded from the cloud platform, more info here: https://community.lansweeper.com/t5/sites/install-network-discovery/ta-p/72388\n* Info on Lansweeper Discovery: https://community.lansweeper.com/t5/sites/lansweeper-discovery/ta-p/75199#feedbackquestions\n* OT specific: https://community.lansweeper.com/t5/lansweeper-ot/how-to-scan-your-ot/ta-p/64599",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://lsagentrelay.lansweeper.com/",
-          "description": "Our cloud relay server connection using LsAgent. If the computers you're scanning do not have a direct connection to your Lansweeper installation, scanned LsAgent data can be sent to our relay server in the cloud. This is only used in our old Lansweeper Classic software, so if you start the trial you should select our on-premises software (Lansweeper Classic).\n\nOur LsAgent is a cross-platform scanning agent that can scan computers both inside and outside of your network. It automatically collects an inventory from the computer it's installed on and sends the data back to the Lansweeper Classic installation, this can be done through our relay server in the cloud.\n\nFor this, you must enable relay access in your Lansweeper Classic installation. \nScanned LsAgent data is sent securely over HTTPS (TLS 1.2) to the relay server in Microsoft Azure, where it is encrypted as well. Your Lansweeper scanning server can retrieve the scanned data from the relay server, after which it is deleted from the relay. In order to use the relay server, make sure outbound traffic is allowed on your Lansweeper scanning server. Specifically, the scanning server must be able to make an outbound connection to port 443 of lsagentrelay.lansweeper.com, the cloud relay server. \n\nMore information about LsAgent can be found on our website: https://community.lansweeper.com/t5/scanning-your-network/introduction-to-lsagent-for-windows-linux-and-mac/ta-p/64473\n\nThe use of the relay server must explicitly be enabled in the Lansweeper web console. It is not enabled by default!",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": " lsrunase2.0 and lsencrypt2.0 ",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "careers.lansweeper.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.lansweeper.com/forum",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "9889b03a-9d1e-44fd-b635-af6e8bd72950",
     "name": "Liferay VDP",
     "company_handle": "liferay",
@@ -8412,6 +8404,109 @@
     }
   },
   {
+    "id": "23f5d877-7948-4740-830c-393e66753fc4",
+    "name": "Monzo Public Bug Bounty Program",
+    "company_handle": "monzobank",
+    "handle": "monzopublicbugbountyprogram",
+    "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "GBP"
+    },
+    "max_bounty": {
+      "value": 12500,
+      "currency": "GBP"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.monzo.com",
+          "description": "The crux of Monzo where the APIs live as well as Monzo Business. Excludes the main website (like `monzo.com`/`www.monzo.com`).",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.prod-ffs.io",
+          "description": "Where our internet-facing services are accessed",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "ios",
+          "endpoint": "1052238659",
+          "description": "The public seed of the Monzo app on iOS",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "android",
+          "endpoint": "co.uk.getmondo",
+          "description": "The public seed of the Monzo app on Android",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.monzo.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "monzo.com",
+          "description": null,
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*/p2p/*",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*/contact-discovery/*",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*/inbound-p2p/*",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.monzo.me",
+          "description": "Houses the services for the pay me/request payment feature",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "community.monzo.com",
+          "description": "We use a third-party, Discourse for our community forums. Third-parties are out of scope for our programs.",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "login.internal.monzo.com",
+          "description": "This is our connection to Okta for internal authentication. Third-parties are out of scope for our programs. ",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "monzo.me",
+          "description": "Monzo.me is a service that allows Monzo users to easily receive money from others via a personalised link, even if the sender doesn't have a Monzo account.",
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
     "id": "c45fe6df-1e31-4701-8e75-e9f01919ea20",
     "name": "NVIDIA Vulnerability Disclosure Program",
     "company_handle": "nvidia",
@@ -9057,157 +9152,6 @@
         {
           "type": "wildcard",
           "endpoint": "*.vectus.in",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
-    "id": "694f3e58-f408-4a3f-8e2a-1b562650399a",
-    "name": "Personio",
-    "company_handle": "personio",
-    "handle": "personio",
-    "url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 5000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.app.personio-dev.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.app.personio.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.personio-internal.de",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.personio.tools",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "api.personio-dev.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "api.personio.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "https://*.personio.de",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "https://*.personiowhistleblowing.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://hug.personio.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://sec-test-<intigriti handle>-<nn>.personio.de",
-          "description": "Please see FAQ for creation instructions",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://www.personio.com/free-trial/",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://www.personio.de/kostenlos-testen/",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "https://community.personio.com",
-          "description": "This is a feature outsourced to [Gainsight](https://www.gainsight.com/).\nPlease use [their Vulnerability Disclosure Program](https://www.gainsight.com/security/vulnerability-disclosure-program/) for any findings, but feel free to drop a submission here if its a `Critical` finding that direcly entails a High impact to Personio.",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "Other assets owned by Personio",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.circula.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": " www.personio.de",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "personio.slack.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "statuspage.personio.de",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "support.personio.de",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.personio.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.personio.es",
           "description": null,
           "impact": "Out of scope"
         }
@@ -13216,6 +13160,162 @@
           "endpoint": "*.rallyforestaurants.com",
           "description": null,
           "impact": "Tier 2"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "2e52d6d3-da18-467f-836e-7a22b82bef5f",
+    "name": "Tomorrowland",
+    "company_handle": "tomorrowland",
+    "handle": "tomorrowland",
+    "url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2500,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "cas.tomorrowland.com",
+          "description": "Bounty Boosts: This application is temporarily treated as a Tier 2 app for the duration of the spotlight period.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.weareone.world",
+          "description": "Currently as T2, will be evaluated on individual basis.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "belgium.tomorrowland.com",
+          "description": "Vulnerabilities found on either winter/brasil/belgium .tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "brasil.tomorrowland.com",
+          "description": "Vulnerabilities found on either winter/brasil/belgium .tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "android",
+          "endpoint": "com.tomorrowland.oneworldradio",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "globaljourney.tomorrowland.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "my.tomorrowland.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "ios",
+          "endpoint": "one-world-radio-tomorrowland/id1485778856",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "tlbe.prod.tomorrowland.com",
+          "description": "Vulnerabilities found on either TLFR/TLBR/TLBE.prod.tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "tlbr.prod.tomorrowland.com",
+          "description": "Vulnerabilities found on either TLFR/TLBR/TLBE.prod.tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "tlfr.prod.tomorrowland.com",
+          "description": "Vulnerabilities found on either TLFR/TLBR/TLBE.prod.tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "winter.tomorrowland.com",
+          "description": "Vulnerabilities found on either winter/brasil/belgium .tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "winterpackages.tomorrowland.com",
+          "description": "Out of Scope: bypassing payment process",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.tomorrowland.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "store.tomorrowland.com",
+          "description": "Vulnerabilities found on either brasil-store/store .tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "brasil-store.tomorrowland.com",
+          "description": "Vulnerabilities found on either brasil-store/store .tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.stag.tomorrowland.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.stag.weareone.world",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.tomorrowland.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "components.stag.tomorrowland.com",
+          "description": "Vulnerabilities found on either components.stag.tomorrowland.com or components.tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "components.tomorrowland.com",
+          "description": "Vulnerabilities found on either components.stag.tomorrowland.com or components.tomorrowland.com will be considered duplicate.",
+          "impact": "Tier 3"
         }
       ],
       "out_of_scope": []
